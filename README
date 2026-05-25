@@ -1,0 +1,32 @@
+🎨 Premium 3D Glassmorphic Portfolio
+A stunning, modern portfolio website featuring advanced glassmorphism design patterns, 3D animations, and interactive elements. This is a complete redesign of Unnati Kawale's portfolio with cutting-edge web technologies.
+✨ Features
+🎭 Design & Aesthetics
+
+Glassmorphism Design: High-impact glass effect panels with blur and transparency
+3D Background: Interactive Three.js particle system with rotating animations
+Gradient Orbs: Floating animated gradient elements for visual depth
+Modern Typography: Outfit font family for sleek, professional appearance
+Smooth Animations: Keyframe animations, scroll triggers, and micro-interactions
+
+🎯 Interactive Elements
+
+Smooth Scroll Navigation: Elegant navigation with active link indicators
+Scroll Indicator: Visual feedback showing more content below
+Hover Effects: Interactive cards that respond to mouse movement
+Mobile Menu: Responsive hamburger navigation for all devices
+Form Validation: Smart contact form with real-time error checking
+
+📱 Responsive Design
+
+Fully responsive on mobile, tablet, and desktop
+Optimized performance across all devices
+Mobile-first approach with progressive enhancement
+Touch-friendly interface elements
+
+⚡ Performance
+
+Smooth 60fps animations using requestAnimationFrame
+Optimized Three.js rendering
+Lazy loading support for images
+Minimal external dependencies
